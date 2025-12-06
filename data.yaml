@@ -1,0 +1,9 @@
+path: ./dataset  # dataset root dir
+train: train/images
+val: val/images
+test: test/images
+
+# Classes
+names:
+  0: weed
+  1: crop  # if you have multiple classes
